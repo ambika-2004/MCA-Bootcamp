@@ -1,0 +1,131 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOBILLLLEEE</title>
+  <style>
+    * {
+         margin: 0; padding: 0; 
+         }
+    body { 
+         color: #333;
+         }
+    .topnav {
+      background-color: #f1aeae;
+      padding: 10px 0;
+    }
+    .topnav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    .topnav a {
+      color: #0f0101;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+      padding: 6px;
+    }
+    .topnav a:hover {
+      color: #440606;
+    }
+
+    /* Hero / featured section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #9cddfc;
+    }
+    .hero h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.1em;
+      color: #010201;
+    }
+
+    /* Product grid layout */
+    .main{
+        width: fit-content%;
+
+    }
+    .products {
+      display: flex;
+      gap: 20px;
+      width: 100%;    
+      margin: 40px auto;
+      padding: 10px 20px;
+    }
+    .product-card {
+      border: 1px solid #e0e0e0;
+      text-align: center;
+      padding: 15px;
+      transition: box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      box-shadow: 0 2px 8px rgba(139, 221, 6, 0.1);
+    }
+    .product-card img {
+      width: 250px;
+      height: 30%;
+    }
+    .product-card h3 {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+    .product-card p {
+      font-size: 0.95em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <nav class="topnav">
+    <ul>
+      <li><a href="#">Smart phones</a></li>
+      <li><a href="#">Tablets</a></li>
+      <li><a href="#">Lifestyle</a></li>
+      <li><a href="#">Discover</a></li>
+      <li><a href="#">Support</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <h1>Featured Product</h1>
+    <p>A MOBILE PHONE, commonly referred to as a cellular or cell phone, is a portable device that enables wireless communication.</p>
+  </section>
+
+  <!-- Product grid -->
+  <main>
+    <div class="main">
+    <img src="https://i03.appmifile.com/500_operator_in/04/07/2025/c99723a8adfe687b167f1144aafd8a73.jpg?thumb=1&w=1400&f=webp&q=85" alt="">
+    </div>
+    <div class="container">
+        <div class="product">
+            <img src="https://i03.appmifile.com/738_item_in/21/01/2025/d8f5a301a8af8c815d4889b5cd9171f8.png?thumb=1&f=webp&q=85" alt="">
+            <p>REDMI 5G</p>
+        </div>
+         <div class="product">
+            <img src="https://i03.appmifile.com/738_item_in/21/01/2025/d8f5a301a8af8c815d4889b5cd9171f8.png?thumb=1&f=webp&q=85" alt="">
+            <p>REDMI 5G</p>
+        </div>
+         <div class="product">
+            <img src="https://i03.appmifile.com/738_item_in/21/01/2025/d8f5a301a8af8c815d4889b5cd9171f8.png?thumb=1&f=webp&q=85" alt="">
+            <p>REDMI 5G</p>
+    </div>
+    <div class="product">
+            <img src="data:image/jpeg;base64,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"alt="">
+            <p>REDMI 5G</p>
+            </div>
+  </section>
+
+</body>
+</html>
+
+</body>
+</html>
